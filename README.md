@@ -176,6 +176,9 @@ Após estudar este material, o candidato deverá estar mais preparado para:
 - Conduzir negociações salariais com confiança.
 - Aumentar suas chances de aprovação em processos sele
 
+## Link do Notebook
+- O Guia Essencial para Entrevistas de Emprego: https://notebooklm.google.com/notebook/54214fcd-4650-487f-aa9b-3fa7e829d24a/preview
+
 ## 📄 Licença
 
 Este material possui finalidade educacional e de desenvolvimento profissional. Para a plataforma dio.me: https://www.dio.me/sign-up?ref=AF09NCKTFOJE
